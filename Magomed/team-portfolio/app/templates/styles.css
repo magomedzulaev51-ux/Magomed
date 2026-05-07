@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #f1f5f9;
+    line-height: 1.5;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 0;
+    padding: 2rem 1.8rem;
+    box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    width: 100%;
+}
+
+/* header */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: 2px solid #e9eef3;
+    padding-bottom: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.brand h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #0f2b3d, #1e4a6e);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.email {
+    background: #eef2ff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 60px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #1e3a8a;
+}
+
+/* about */
+.about {
+    background: #effbff;
+    border-left: 5px solid #08a2ea;
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.about h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: #0080ff;
+}
+
+.about p {
+    font-size: 1rem;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* sites grid */
+.sites-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    margin: 2rem 0 1.5rem;
+}
+
+.site-card {
+    flex: 1;
+    min-width: 260px;
+    max-width: 320px;
+    background: #ffffff;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid #eef2ff;
+    overflow: hidden;
+}
+
+.site-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.15);
+    border-color: #cbd5e1;
+}
+
+.photo {
+    height: 180px;
+    background: linear-gradient(145deg, #cbd5e6, #e2e8f0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+}
+
+.photo::before {
+    content: "📷";
+}
+
+.site-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 1rem 1rem 0.5rem;
+    color: #0f172a;
+}
+
+.btn-link {
+    display: block;
+    text-align: center;
+    background: #eef2ff;
+    margin: 0.8rem 1.2rem 1.2rem;
+    padding: 0.7rem 0;
+    border-radius: 60px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #1e40af;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.btn-link:hover {
+    background: #1e40af;
+    color: white;
+}
+
+/* footer */
+.footer {
+    width: 100%;
+    background: #0f172a;
+    border-radius: 0;
+    padding: 2rem 0;
+    color: #e2e8f0;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-info {
+    text-align: left;
+}
+
+.footer-info p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+.footer-info .footer-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.footer-contacts {
+    text-align: right;
+}
+
+.footer-contacts a {
+    color: #38bdf8;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-contacts a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+}
+
+.contact-email, .contact-phone {
+    font-size: 0.95rem;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 1.5rem auto 0;
+    padding: 1rem 1.8rem 0;
+    text-align: center;
+    border-top: 1px solid #334155;
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+/* responsive */
+@media (max-width: 700px) {
+    body {
+        padding: 0;
+    }
+    .container {
+        padding: 1.2rem;
+        margin: 0;
+        border-radius: 0;
+    }
+    .brand h1 {
+        font-size: 1.5rem;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-info, .footer-contacts {
+        text-align: center;
+    }
+    .contact-item {
+        justify-content: center;
+    }
+    .footer-bottom {
+        margin-top: 1rem;
+    }
+}
